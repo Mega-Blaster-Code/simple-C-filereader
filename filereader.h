@@ -24,6 +24,6 @@
 
 #endif
 
-unsigned char *FRread(const char *file_path, const char *mode, size_t *size);
+char *FRread(const char *file_path, const char *mode, size_t *size);
 
 #endif
